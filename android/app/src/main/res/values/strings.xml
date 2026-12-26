@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AssistyouAi</string>
+    <string name="title_activity_main">AssistyouAi</string>
+    <string name="package_name">com.palu2401.assistyouai</string>
+    <string name="custom_url_scheme">com.palu2401.assistyouai</string>
+</resources>
